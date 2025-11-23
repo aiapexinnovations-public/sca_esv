@@ -1,0 +1,188 @@
+/**
+ * Swiss Tryon Frontend Styles
+ */
+
+.swiss-tryon-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.swiss-tryon-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.swiss-tryon-message {
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    display: none;
+}
+
+.swiss-tryon-message.success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.swiss-tryon-message.error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.swiss-tryon-message.info {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}
+
+.swiss-tryon-dropzone {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: center;
+    background: #f9f9f9;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.swiss-tryon-dropzone:hover {
+    border-color: #999;
+    background: #f5f5f5;
+}
+
+.swiss-tryon-dropzone.dragover {
+    border-color: #4CAF50;
+    background: #e8f5e9;
+}
+
+.swiss-tryon-dropzone-icon {
+    font-size: 48px;
+    color: #999;
+    margin-bottom: 15px;
+}
+
+.swiss-tryon-dropzone-text {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.swiss-tryon-dropzone-subtext {
+    font-size: 14px;
+    color: #999;
+}
+
+.swiss-tryon-file-input {
+    display: none;
+}
+
+.swiss-tryon-preview {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 4px;
+    display: none;
+}
+
+.swiss-tryon-preview img {
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.swiss-tryon-actions {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.swiss-tryon-upload-btn {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.swiss-tryon-upload-btn:hover {
+    background: #45a049;
+}
+
+.swiss-tryon-upload-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.swiss-tryon-result {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    display: none;
+}
+
+.swiss-tryon-result h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.swiss-tryon-result-image {
+    text-align: center;
+}
+
+.swiss-tryon-result-image img {
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+.swiss-tryon-result-image a {
+    display: inline-block;
+    margin: 10px;
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.swiss-tryon-result-image a:hover {
+    text-decoration: underline;
+}
+
+.processed-time {
+    font-size: 12px;
+    color: #999;
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .swiss-tryon-container {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .swiss-tryon-title {
+        font-size: 20px;
+    }
+
+    .swiss-tryon-dropzone {
+        padding: 30px 15px;
+    }
+
+    .swiss-tryon-upload-btn {
+        width: 100%;
+    }
+}
